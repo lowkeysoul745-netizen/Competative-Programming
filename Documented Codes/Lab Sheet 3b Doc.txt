@@ -1,0 +1,21 @@
+Lab Sheet 3b:
+
+Code:
+while True:
+    a, b, p, k = map(int, input("Enter integers (a b p k):").split())
+    n = (a*b)%p
+    rem = n % k
+    if rem == 0:
+        print("Divisible.")
+    else:
+        print("Not Divisible")
+
+Output:
+Enter integers (a b p k):10 10 6 2
+Divisible.
+Enter integers (a b p k):10 10 6 3
+Not Divisible.
+Enter integers (a b p k):123456 789012 1000000 7
+Not Divisible.
+Enter integers (a b p k):100000 200000 1000000 4
+Divisible.

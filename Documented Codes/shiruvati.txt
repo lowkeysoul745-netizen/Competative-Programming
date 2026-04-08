@@ -1,0 +1,170 @@
+#LAB-1A use and bruh..
+amt=int(input())
+
+if(amt<1000):
+    fin_amt=amt
+
+elif(amt>=1000 and amt<5000):
+    fin_amt=amt-(amt*0.10) #this is for 10% discount
+
+elif(amt>=5000 and amt<10000):
+    fin_amt = amt-(amt*0.20)
+
+else:
+    fin_amt = amt-(amt*0.25)-500
+
+print(fin_amt)
+
+#LAB-1B
+n = int(input())
+subtotal = 0
+
+# 1. Calculate subtotal with item discounts
+for _ in range(n):
+    price, discount = map(int, input().split())
+    subtotal += price * (100 - discount) / 100
+
+# 2. Find the best order-level discount
+d1 = subtotal * 0.10 if subtotal > 500 else 0
+d2 = 150 if subtotal > 1000 else 0
+
+# 3. Subtract the biggest discount and print
+print(int(subtotal - max(d1, d2)))
+
+#LAB-2A
+n,m = map(int,input().split()) #m is the modulo
+arr=list(map(int,input().split())) #n is for array size
+
+total=0
+for i in arr:
+    total=(total+i)%m
+
+print(total)
+
+#LAB-2B
+
+# Read input and convert to integers
+a, m, p = map(int, input().split())
+
+result = 1
+a = a % p  # Ensure 'a' starts smaller than 'p'
+
+while m > 0:
+    # If the exponent (m) is odd, multiply the result by 'a'
+    if m % 2 == 1:
+        result = (result * a) % p
+    
+    # Square the base and reduce the exponent by half
+    a = (a * a) % p
+    m //= 2
+
+print(result)
+
+#LAB-3A
+
+# Read n (items) and p (modulus)
+n, p = map(int, input().split())
+final_total = 0
+
+for _ in range(n):
+    a, m = map(int, input().split())
+    
+    # Manual Modular Exponentiation logic
+    res = 1
+    a %= p
+    while m > 0:
+        if m % 2: # Same as m % 2 == 1
+            res = (res * a) % p
+        a = (a * a) % p
+        m //= 2
+        
+    # Add to running total and modulo again
+    final_total = (final_total + res) % p
+
+print(final_total)
+
+#LAB-3B
+
+a,b,p,k = map(int,input().split())
+res=(a*b)%p
+
+if res%k==0:
+    print("div")
+else:
+    print("not div") 
+
+
+
+#LAB-4A
+
+def comb(n,k):
+    if k>n:
+        return 0
+    r=1
+
+    for i in range(k):
+        r=r*(n-i)//(i+1)
+    return r
+
+n,k=map(int,input().split())
+print(comb(n,k))
+
+#LAB-4B
+
+def factorial(n):
+    fact = 1
+    for i in range(1, n + 1):
+        fact *= i
+    return fact
+
+# Input
+N, K = map(int, input().split())
+
+# Combination using factorials
+result = factorial(N) // (factorial(K) * factorial(N - K))
+print(result)
+
+#LAB-5A
+
+def combination(n, k):
+    if k < 0 or k > n: return 0
+    if k == 0 or k == n: return 1
+    if k > n // 2: k = n - k
+    
+    num, den = 1, 1
+    for i in range(k):
+        num = num * (n - i)
+        den = den * (i + 1)
+    return num // den
+
+k, r = map(int, input().split())
+
+favorable = combination(13, r) * combination(39, k - r)
+total = combination(52, k)
+
+print(f"{favorable / total:.6f}")
+
+
+
+#5B
+
+def nCr(n, k):
+    if k < 0 or k > n: return 0
+    res = 1.0
+    for i in range(min(k, n - k)):
+        res = res * (n - i) / (i + 1)
+    return res
+
+N, D, K, R = map(int, input().split())
+
+# Probability = (Ways to pick R from D) * (Ways to pick K-R from N-D) / (Total ways to pick K from N)
+ans = (nCr(D, R) * nCr(N - D, K - R)) / nCr(N, K)
+print(f"{ans:.6f}")
+
+
+
+
+
+
+
+

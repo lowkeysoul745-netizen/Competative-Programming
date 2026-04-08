@@ -1,0 +1,14 @@
+CODE:
+n, m = map(int, input().split())
+arr = list(map(int, input().split()))
+sum = 0
+for i in range(n):
+    sum += arr[i]
+rem = sum%m
+print(rem)
+
+OUTPUT:
+
+5 7 
+10 20 30 40 50
+3

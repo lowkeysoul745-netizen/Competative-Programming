@@ -1,0 +1,32 @@
+CODE:
+n = int(input("Enter total no of items: "))
+
+if n <= 100:
+    total = 0
+    for i in range(n):
+        a, b = map(int, input("Enter price and discount separated by space: ").split())
+        total += a * (1 - b / 100)
+
+    # Apply additional discounts
+    if 500 <= total < 1000:
+        total -= total * 0.1
+    elif total >= 1000:
+        discount = total * 0.1
+        if discount < 150:
+            total -= 150
+        else:
+            total -= discount
+
+    print("Total amount after discounts:", total)
+else:
+    print("Number of items should not exceed 100")
+
+OUTPUT:
+Enter total purchase amount: 500 
+Final amount to be paid: 500
+Enter total purchase amount: 1200
+Final amount to be paid: 1080.0
+Enter total purchase amount: 5400
+Final amount to be paid: 4320.0
+Enter total purchase amount: 12000 
+Final amount to be paid: 8500.0

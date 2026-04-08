@@ -1,0 +1,13 @@
+Lab 2-B
+modululo division problem 2
+
+Code:
+while True:
+    a,m,p = map(int, input("Enter integers (a, m, p):").split())
+    print(a**m % p)
+
+output:
+Enter integers (a, m, p):2 10 1000
+24
+Enter integers (a, m, p):2 10 100
+24

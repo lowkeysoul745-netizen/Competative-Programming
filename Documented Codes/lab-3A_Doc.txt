@@ -1,0 +1,18 @@
+lab-3A_Doc
+Modulo Problem 3
+
+Code:
+while True:
+    a,b = map(int, input("Enter total no of number pairs and modulus number(n m):").split())
+    sum = 0
+    for i in range(a):
+        n,m = map(int, input("Enter number pairs(a b):").split())
+        sum += n**m
+    print(sum % b)
+
+Output:
+Enter total no of number pairs and modulus number(n m):3 1000
+Enter number pairs(a b):2 10
+Enter number pairs(a b):3 5
+Enter number pairs(a b):5 3
+392
