@@ -31,3 +31,13 @@ for i in range(n):
 # 1 3
 
 # Ouptut:
+# Adjacency Matrix
+# 0 1 1 0
+# 1 0 0 1
+# 1 0 0 0
+# 0 1 0 0
+# Adjacency List
+# 0 -> 1 2
+# 1 -> 0 3
+# 2 -> 0
+# 3 -> 1

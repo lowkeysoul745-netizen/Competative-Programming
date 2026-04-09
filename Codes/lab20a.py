@@ -40,3 +40,16 @@ root = nodes[root_candidates.pop()]
 
 print("File System Traversal (Preorder)")
 preorder(root)
+
+
+# Input:
+# 5
+# 1 2 3
+# 2 4 5
+# 3 -1 -1
+# 4 -1 -1
+# 5 -1 -1
+
+# Output:
+# File System Traversal (Preorder)
+# 1 2 4 5 3 

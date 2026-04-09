@@ -20,3 +20,22 @@ for name, price in cart:
     total += price
 
 print("Total Price =", total)
+
+
+# Input: 
+# 4
+# apple 100
+# banana 50
+# milk 80
+# bread 40
+# 2
+# apple 10
+# milk 20
+
+
+# output : 
+# apple 90
+# banana 50
+# milk 64
+# bread 40
+# Total Price = 244

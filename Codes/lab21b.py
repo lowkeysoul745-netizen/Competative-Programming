@@ -37,3 +37,17 @@ for _ in range(n):
 # FIND report.txt
 # DELETE notes.txt
 # FIND notes.txt
+
+
+# output : 
+# 5
+# CREATE docs report.txt
+# File Created
+# CREATE docs notes.txt
+# File Created
+# FIND report.txt
+# File Exists
+# DELETE notes.txt
+# File Deleted
+# FIND notes.txt
+# File Not Found

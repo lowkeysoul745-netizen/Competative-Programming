@@ -44,3 +44,7 @@ dfs(start)
 # 1 3
 # 1 4
 # 0
+
+# output:
+# BFS Traversal: 0 1 2 3 4 
+# DFS Traversal: 0 1 3 4 2 

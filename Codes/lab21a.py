@@ -20,3 +20,20 @@ if search_file in file_index:
     print("File Found")
 else:
     print("File Not Found")
+
+
+
+# Input :
+# 3
+# docs report.txt
+# docs notes.txt
+# images photo.jpg
+# report.txt
+
+# Output:
+# File System Structure
+# docs -> report.txt notes.txt
+# images -> photo.jpg
+
+# Search Result
+# File Found
